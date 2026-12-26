@@ -43,7 +43,7 @@ const formSchema = z.object({
   phone: z.string().min(8, {
     message: "Phone number must be at least 8 digits.",
   }),
-  subject: z.enum(SUBJECTS),
+  subject: z.enum(SUBJECTS, { message: "Required" }),
   message: z.string().min(10, {
     message: "Message must be at least 10 characters.",
   }),

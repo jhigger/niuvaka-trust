@@ -90,6 +90,7 @@ const Carousel = ({ images = gallery, fullWidth = true }: CarouselProps) => {
         navigation={{
           nextEl: ".swiper-button-next",
           prevEl: ".swiper-button-prev",
+          addIcons: false, // the buttons already have their own icons
         }}
         slidesPerView={"auto"}
         spaceBetween={400}
